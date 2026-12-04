@@ -140,8 +140,8 @@ Also on the shelf: [supabase-free-tier-keepalive-agent](https://github.com/LeeKr
 <!-- LEAVE THIS PART ALONE, IT IS FOR A WORKFLOW! -->
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#15](https://github.com/LeeKrane/nixos-dotfiles/issues/15) in [LeeKrane/nixos-dotfiles](https://github.com/LeeKrane/nixos-dotfiles)
-2. 🗣 Commented on [#15](https://github.com/LeeKrane/nixos-dotfiles/issues/15#issuecomment-7296574404) in [LeeKrane/nixos-dotfiles](https://github.com/LeeKrane/nixos-dotfiles)
+1. ❗ Opened issue [#22](https://github.com/LeeKrane/nixos-dotfiles/issues/22) in [LeeKrane/nixos-dotfiles](https://github.com/LeeKrane/nixos-dotfiles)
+2. ℹ️ Labeled issue [#22](https://github.com/LeeKrane/nixos-dotfiles/issues/22) in [LeeKrane/nixos-dotfiles](https://github.com/LeeKrane/nixos-dotfiles)
 <!--END_SECTION:activity-->
 
 </div>
