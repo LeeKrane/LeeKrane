@@ -140,8 +140,8 @@ Also on the shelf: [supabase-free-tier-keepalive-agent](https://github.com/LeeKr
 <!-- LEAVE THIS PART ALONE, IT IS FOR A WORKFLOW! -->
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#2](https://github.com/Chepchek/SurrounDead-Coop/pull/2) in [Chepchek/SurrounDead-Coop](https://github.com/Chepchek/SurrounDead-Coop)
-2. ❗ Opened issue [#1](https://github.com/Chepchek/SurrounDead-Coop/issues/1) in [Chepchek/SurrounDead-Coop](https://github.com/Chepchek/SurrounDead-Coop)
+1. 🎉 Merged PR [#2](https://github.com/Chepchek/SurrounDead-Coop/pull/2) in [Chepchek/SurrounDead-Coop](https://github.com/Chepchek/SurrounDead-Coop)
+2. 💪 Opened PR [#2](https://github.com/Chepchek/SurrounDead-Coop/pull/2) in [Chepchek/SurrounDead-Coop](https://github.com/Chepchek/SurrounDead-Coop)
 <!--END_SECTION:activity-->
 
 </div>
