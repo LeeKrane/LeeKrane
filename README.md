@@ -140,8 +140,8 @@ Also on the shelf: [supabase-free-tier-keepalive-agent](https://github.com/LeeKr
 <!-- LEAVE THIS PART ALONE, IT IS FOR A WORKFLOW! -->
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned PR [#26](https://github.com/LeeKrane/nixos-dotfiles/pull/26) in [LeeKrane/nixos-dotfiles](https://github.com/LeeKrane/nixos-dotfiles)
-2. 🚀 Published release [v0.2](https://github.com/LeeKrane/SD-KranesBiggerContainers/releases/tag/v0.2) in [LeeKrane/SD-KranesBiggerContainers](https://github.com/LeeKrane/SD-KranesBiggerContainers)
+1. 🎉 Merged PR [#29](https://github.com/LeeKrane/nixos-dotfiles/pull/29) in [LeeKrane/nixos-dotfiles](https://github.com/LeeKrane/nixos-dotfiles)
+2. 💪 Opened PR [#29](https://github.com/LeeKrane/nixos-dotfiles/pull/29) in [LeeKrane/nixos-dotfiles](https://github.com/LeeKrane/nixos-dotfiles)
 <!--END_SECTION:activity-->
 
 </div>
